@@ -1,0 +1,3 @@
+apis:
+  api-docs/openapi.yaml:
+    alias: "library-management-system-api"
